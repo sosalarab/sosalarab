@@ -19,7 +19,7 @@ HTML · CSS · JavaScript · PHP · SQL (MySQL)
 
 - **DispatchHub** — delivery management system for Nigerian courier businesses. Plain PHP + MySQL, 13-table database, shipment tracking, rider management, customer booking.
 - **Beep** — food-delivery web app. 263-item menu across 35 categories, real accounts, database orders with an admin flow, online payment.
-- **PushCount** — push-up counter web app with camera-based rep counting, accounts, daily goals and training stats stored in MySQL.
+- **Luma** — calm weight-loss companion for beginners: personal calorie engine (Mifflin-St Jeor) with safety floors, meal, water, weight and workout logging, weekly reviews, premium plans and an admin panel. PHP + MySQL.
 - **This portfolio** — [sosalarab.github.io](https://sosalarab.github.io), designed and built by hand. No template, no page builder.
 
 ## Find me
